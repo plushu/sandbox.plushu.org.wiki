@@ -4,4 +4,5 @@ Welcome to the sandbox.plushu.org wiki!
 
 ```dot
 start -> updates -> build -> hotpatch
+updates -> updates
 ```
